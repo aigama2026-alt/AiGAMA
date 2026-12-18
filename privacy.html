@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="aGVJF5UC2sdxecTn2peAi9qmZpqhLksQKVop2zjfUcA">
   <title>Privacy Policy – AiGAMA</title>
-  <meta name="description" content="How AiGAMA, an internal Google Ads tool, handles data from this website and from the Google Ads accounts we manage.">
+  <meta name="description" content="How AiGAMA uses Google user data (Google Ads, Google Analytics, Google Drive) and the Gemini API, and how it handles data from this website.">
   <link rel="canonical" href="https://aigama.app/privacy.html">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -28,10 +28,10 @@
 <main class="legal">
   <div class="wrap narrow">
     <h1>Privacy Policy</h1>
-    <p class="updated muted">Last updated: November 6, 2026</p>
+    <p class="updated muted">Last updated: December 18, 2026</p>
 
     <div class="box">
-      <p><strong>In short:</strong> AiGAMA is an internal tool. Only our team uses it, on Google Ads accounts we are authorized to manage. It runs on our own computers. We use Google Ads data only to manage those accounts and never sell it. On this website, Google Analytics and Google Ads cookies are used only if you allow them.</p>
+      <p><strong>In short:</strong> AiGAMA is an internal tool. Only our team uses it, on Google Ads accounts we are authorized to manage. It runs on your own computer, with no central server that stores Google data. We use Google user data only to run AiGAMA’s features and never sell or share it. On this website, Google Analytics and Google Ads cookies are used only if you allow them.</p>
     </div>
 
     <h2>1. Who is responsible for your data</h2>
@@ -85,6 +85,18 @@
             <td>While we manage the account; deleted within 30 days after our work ends</td>
           </tr>
           <tr>
+            <td><strong>Google Analytics data</strong> (read-only) of the property linked to the same Google Ads account: sales and traffic figures</td>
+            <td>To show sales and traffic next to Google Ads results</td>
+            <td>Our contract with the client (Art. 6(1)(b)); for client accounts we act on the client’s behalf (Art. 28)</td>
+            <td>Same as Google Ads data</td>
+          </tr>
+          <tr>
+            <td><strong>Google Drive files AiGAMA creates</strong>: the product feed spreadsheet for Google Merchant Center</td>
+            <td>To create and update the product feed</td>
+            <td>Our contract with the client (Art. 6(1)(b))</td>
+            <td>Stays in your Google Drive until you delete it</td>
+          </tr>
+          <tr>
             <td><strong>Google Tag Manager data</strong> of client containers we are given access to</td>
             <td>To set up conversion tracking for client accounts</td>
             <td>Our contract with the client (Art. 6(1)(b))</td>
@@ -107,41 +119,66 @@
     </div>
     <p>We may keep some data longer if the law requires it, or to establish, exercise or defend legal claims.</p>
 
-    <h2>4. Google user data</h2>
-    <p>AiGAMA uses Google APIs: the Google Ads API, the Google Tag Manager API and Sign in with Google. It accesses only the Google Ads accounts and Tag Manager containers we are authorized to manage, and only to provide the features of the tool.</p>
-    <p>AiGAMA’s use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <h2>4. Google user data AiGAMA accesses</h2>
+    <p>AiGAMA asks for these Google permissions, and uses each one only for the feature listed:</p>
     <ul>
-      <li>We do not sell Google user data.</li>
-      <li>We do not transfer Google user data to others, except to service providers needed to run AiGAMA, to comply with law, or as part of a merger or sale with notice to those affected.</li>
+      <li><strong>Google Ads</strong> (<code style="overflow-wrap: anywhere">https://www.googleapis.com/auth/adwords</code>): to show reports on your Google Ads accounts, find ways to improve them, and make changes. Every change is shown to you first and only happens after you click Approve.</li>
+      <li><strong>Google Analytics</strong> (read-only, <code style="overflow-wrap: anywhere">https://www.googleapis.com/auth/analytics.readonly</code>): to show sales and traffic figures from the Analytics property linked to the same Google Ads account. AiGAMA never changes anything in Analytics.</li>
+      <li><strong>Google Drive</strong> (only files AiGAMA creates, <code style="overflow-wrap: anywhere">https://www.googleapis.com/auth/drive.file</code>): to create and update a product feed spreadsheet for Google Merchant Center. AiGAMA cannot see any other file in your Drive.</li>
+    </ul>
+    <p style="margin-top: 10px">AiGAMA also uses Sign in with Google and the Google Tag Manager API to connect these services and set up conversion tracking for accounts we are authorized to manage. New campaigns are created paused.</p>
+
+    <h2>5. How AI is used (Gemini)</h2>
+    <p>AiGAMA uses Google’s Gemini API to answer your questions and to write suggestions. To do this, the relevant parts of your Google Ads and Analytics data (for example campaign names, keywords, search terms, costs and conversions) are sent to the Gemini API when you ask something or open a page that needs AI.</p>
+    <ul>
+      <li>This data is used only to answer your request.</li>
+      <li>It is not used to train or improve AI models. AiGAMA uses the paid Gemini API, under which Google does not use prompts or responses to improve its products.</li>
+      <li>No data is sent to any other AI provider.</li>
+    </ul>
+    <p style="margin-top: 10px">AiGAMA makes no decisions about people with legal or similarly significant effects (Art. 22 GDPR). All changes are suggestions until a person approves them.</p>
+
+    <h2>6. Sharing</h2>
+    <p>AiGAMA does not sell, rent or share Google user data with anyone. Data is sent only to Google’s own services (Google Ads, Google Analytics, Google Drive and the Gemini API) to run the features above. AiGAMA does not use Google user data for advertising, and people do not read your data, unless you ask for help and share it yourself, or the law requires it.</p>
+    <p>For this website (not the AiGAMA tool), we also use these providers:</p>
+    <ul>
+      <li><strong>Google Ireland Limited / Google LLC</strong> (Ireland/USA): Google Tag Manager, Google Analytics (if you allow Analytics) and Google Ads conversion tracking and remarketing (if you allow Marketing). For website analytics and ads, Google acts partly as an independent controller under its own policies. This never uses Google user data from the AiGAMA tool.</li>
+      <li><strong>GitHub (Microsoft)</strong> (USA): hosting of this website.</li>
+      <li><strong>Our email provider</strong>: our emails, including AiGAMA’s daily summary emails to our team.</li>
+    </ul>
+    <p style="margin-top: 10px">We will update this list before we use a new kind of provider.</p>
+
+    <h2>7. Limited Use</h2>
+    <p>AiGAMA's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <ul>
       <li>We do not use Google user data for advertising, including retargeting or interest-based ads.</li>
       <li>We do not use Google user data to develop, improve or train general AI or machine learning models.</li>
-      <li>Our specialists see Google user data only to do the account work they were asked to do, for security, or to comply with law.</li>
     </ul>
-    <p>Changes to a Google Ads account are made only after a specialist approves them. New campaigns are created paused. The marketing cookies on this website (section 8) are separate and never use data from the tool.</p>
 
-    <h2>5. AI processing and automated decisions</h2>
-    <p>AiGAMA uses Google’s Gemini API to read websites and account data and to suggest ads and changes. Only the data needed for a task is sent. Under Google’s terms for the paid Gemini API, Google does not use this data to improve its products.</p>
-    <p>AiGAMA makes no decisions about people with legal or similarly significant effects (Art. 22 GDPR). All changes are suggestions until a person approves them.</p>
-
-    <h2>6. Where data is stored and who we share it with</h2>
-    <p>The AiGAMA tool runs on our own computers. Account data, settings, approvals and change history are stored there, not on a public server. We never sell personal data. We share it only with these providers:</p>
-    <ul>
-      <li><strong>Google Ireland Limited / Google LLC</strong> (Ireland/USA): Google Ads API, Google Tag Manager API, Sign in with Google and Gemini API for the tool. On this website: Google Tag Manager, Google Analytics (if you allow Analytics) and Google Ads conversion tracking and remarketing (if you allow Marketing). For website analytics and ads, Google acts partly as an independent controller under its own policies.</li>
-      <li><strong>GitHub (Microsoft)</strong> (USA): hosting of this website.</li>
-      <li><strong>Our email provider</strong>: our emails, including the tool’s daily summary emails to our team.</li>
-    </ul>
-    <p>We will update this list before we use a new kind of provider. We may also share data if the law requires it.</p>
-
-    <h2>7. Transfers outside the EU/EEA and UK</h2>
+    <h2>8. Transfers outside the EU/EEA and UK</h2>
     <p>Some providers are in the USA. For transfers there, we rely on the EU–U.S. Data Privacy Framework where the provider is certified, or on the European Commission’s Standard Contractual Clauses (with the UK Addendum). You can ask us for a copy.</p>
 
-    <h2>8. Cookies on this website</h2>
+    <h2>9. Cookies on this website</h2>
     <p>This website uses necessary storage and, only if you allow them, analytics cookies (Google Analytics) and marketing cookies (Google Ads conversion tracking and remarketing), loaded through Google Tag Manager. Nothing is sent to Google before you choose, and Google Consent Mode passes on your choice. Fonts are hosted on this site. Details: <a href="cookies.html">Cookie Policy</a>. Change your choice: <a href="#" data-cookie-settings>Cookie settings</a>.</p>
 
-    <h2>9. Security</h2>
-    <p>Our computers are password-protected and access is limited to our team. Google access is given through Google’s own sign-in and can be removed at any time. This website uses HTTPS. If a data breach is likely to put people’s rights at risk, we will tell the authorities and those affected as required by law.</p>
+    <h2>10. Security</h2>
+    <ul>
+      <li>AiGAMA runs on your own computer. It can only be opened from that computer, not from the internet.</li>
+      <li>Your Google sign-in tokens are stored encrypted on your computer.</li>
+      <li>All communication with Google uses encrypted HTTPS connections.</li>
+      <li>AiGAMA has no central server that stores your Google data.</li>
+    </ul>
+    <p style="margin-top: 10px">Our computers are password-protected and access is limited to our team. This website uses HTTPS. If a data breach is likely to put people’s rights at risk, we will tell the authorities and those affected as required by law.</p>
 
-    <h2>10. Your rights (EU, EEA and UK)</h2>
+    <h2>11. Data retention and deletion</h2>
+    <ul>
+      <li>Your data stays on your own computer. AiGAMA’s developers do not receive or keep it.</li>
+      <li>AiGAMA keeps daily backups of its own settings on your computer for 14 days, then deletes them automatically.</li>
+      <li>To remove AiGAMA’s access to your Google account at any time: click Disconnect in AiGAMA Settings, or go to <a href="https://myaccount.google.com/permissions" rel="noopener">https://myaccount.google.com/permissions</a> and remove AiGAMA.</li>
+      <li>To delete all AiGAMA data: delete the AiGAMA folder from your computer.</li>
+      <li>Gemini API requests are kept by Google only as described in the <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Gemini API terms</a> and are not used for training.</li>
+    </ul>
+
+    <h2>12. Your rights (EU, EEA and UK)</h2>
     <ul>
       <li><strong>Access</strong> – get a copy of your data.</li>
       <li><strong>Correct</strong> – fix wrong or incomplete data.</li>
@@ -152,20 +189,20 @@
       <li><strong>Withdraw consent</strong> – at any time, for example with Cookie settings.</li>
       <li><strong>Complain</strong> – to a data protection authority. Our lead authority is the Lithuanian State Data Protection Inspectorate (Valstybinė duomenų apsaugos inspekcija). You can also complain where you live or work, or in the UK to the ICO.</li>
     </ul>
-    <p>Email <a href="mailto:info@aigama.app">info@aigama.app</a>. We reply within one month, free of charge. If your data is in a client’s Google Ads account, we pass your request to that client and help them answer it.</p>
+    <p style="margin-top: 10px">Email <a href="mailto:info@aigama.app">info@aigama.app</a>. We reply within one month, free of charge. If your data is in a client’s Google Ads account, we pass your request to that client and help them answer it.</p>
     <p>Anyone who connected a Google account to AiGAMA can remove its access at any time at <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.</p>
 
-    <h2>11. Your rights (United States)</h2>
+    <h2>13. Your rights (United States)</h2>
     <p>If you live in a US state with a privacy law (such as California, Colorado, Connecticut, Virginia or Utah), you can ask to know, get a copy of, correct and delete your personal information, and you won’t be treated differently for asking. <strong>We do not sell personal information for money.</strong> If you allow Marketing cookies, Google Ads remarketing may count as “sharing” or “targeted advertising” under some state laws; to opt out, turn off Marketing in <a href="#" data-cookie-settings>Cookie settings</a> or use Global Privacy Control, which we honor. You can appeal a refused request by replying to our answer, and then contact your state Attorney General. Email <a href="mailto:info@aigama.app">info@aigama.app</a>.</p>
 
-    <h2>12. Children</h2>
+    <h2>14. Children</h2>
     <p>AiGAMA is a business tool and is not meant for anyone under 16.</p>
 
-    <h2>13. Changes</h2>
+    <h2>15. Changes</h2>
     <p>We will update the date at the top when we change this policy, and tell clients directly about important changes.</p>
 
-    <h2>14. Contact</h2>
-    <p><a href="mailto:info@aigama.app">info@aigama.app</a> or <a href="mailto:admin@aigama.app">admin@aigama.app</a></p>
+    <h2>16. Contact</h2>
+    <p>Questions about privacy or deleting data: <a href="mailto:info@aigama.app">info@aigama.app</a> (or <a href="mailto:admin@aigama.app">admin@aigama.app</a>)</p>
   </div>
 </main>
 
